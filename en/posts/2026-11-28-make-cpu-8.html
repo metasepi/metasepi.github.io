@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en"> <![endif]-->
+<!--[if IE 7]>    <html class="no-js ie7 oldie" lang="en"> <![endif]-->
+<!--[if IE 8]>    <html class="no-js ie8 oldie" lang="en"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="en"> <!--<![endif]-->
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+
+  <title>Let's Play with Hardcaml! - Metasepi</title>
+
+  <meta name="description" content="metasepi.org">
+  <meta name="author" content="Kiwamu Okabe">
+
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link href="http://metasepi.org/rss_en.xml" rel="alternate" title="Blog" type="application/rss+xml">
+
+  <!-- CSS concatenated and minified via ant build script-->
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../../css/syntax.css">
+  <link rel="stylesheet" href="../../css/calendar.css">
+  <!-- end CSS-->
+
+  <link rel="stylesheet" href="../../css/default.css">
+
+  <script src="../../js/libs/modernizr-2.0.6.min.js"></script>
+</head>
+
+<body onload="prettyPrint()">
+  <div id="fb-root"></div>
+  <script>
+    (function(d, s, id) {
+      var js, fjs = d.getElementsByTagName(s)[0];
+      if (d.getElementById(id)) {return;}
+      js = d.createElement(s); js.id = id;
+      js.src = '//connect.facebook.net/ja_JP/all.js#xfbml=1';
+      fjs.parentNode.insertBefore(js, fjs);
+    }(document, 'script', 'facebook-jssdk'));
+  </script>
+
+  <header class="topbar">
+    <div class="container">
+      <div class="brand">
+        <a href="../../">Metasepi</a>
+      </div>
+
+      <div class="nav">
+        <li><a href="../../">Home</a></li>
+        <li><a href="../../en/posts.html">Blog</a></li>
+        <li><a href="../../papers.html">Papers</a></li>
+        <li><a href="../../map.html">Map</a></li>
+        <li><a href="../../memories.html">Memories</a></li>
+        <li><a href="../../about.html">About</a></li>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="content clearfix">
+      <h1>Let's Play with Hardcaml!</h1>
+<div class="info">Posted on November 28, 2026 / Tags: <a title="All pages tagged 'takibi'." href="../../en/tags/takibi.html" rel="tag">takibi</a>, <a title="All pages tagged 'fpga'." href="../../en/tags/fpga.html" rel="tag">fpga</a>, <a title="All pages tagged 'ocaml'." href="../../en/tags/ocaml.html" rel="tag">ocaml</a>, <a title="All pages tagged 'hardcaml'." href="../../en/tags/hardcaml.html" rel="tag">hardcaml</a></div>
+<h2>Table of contents</h2>
+
+<hr>
+<p>I prepared a five-minute lightning talk for the <a href="https://makecpu.connpass.com/event/400470/">8th Homebrew CPU Meetup</a> on November 28, 2026. The slides are below.</p>
+<div class="slide-deck">
+<p><iframe src="../../doc/talks/2026-11-28-make-cpu-8/index.html" title="Let's Play with Hardcaml! -- Building Digital Circuits in an OCaml REPL" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe></p>
+</div>
+<p class="slide-deck-links">
+<a href="../../doc/talks/2026-11-28-make-cpu-8/index.html">Open slides in a new tab</a>
+·
+<a href="../../doc/talks/2026-11-28-make-cpu-8/slides.pdf">Download PDF</a>
+·
+<a href="https://github.com/takibi-lang/takibi-hardware/tree/main/docs/talks/2026-11-28-make-cpu-8">View Markdown source</a>
+</p>
+<p>This talk is a gentle introduction to <a href="https://github.com/janestreet/hardcaml">Hardcaml</a>, an RTL design library embedded in OCaml. Rather than discussing advanced verification techniques, I wanted to share the fun of building digital circuits in an interactive programming environment.</p>
+<p>We start with a simple 5-bit counter and do everything inside <code>utop</code>, an OCaml REPL:</p>
+<ul>
+<li>Describe a digital circuit using ordinary OCaml functions.</li>
+<li>Generate Verilog from the circuit.</li>
+<li>Simulate the circuit cycle by cycle using an ordinary OCaml <code>for</code> loop.</li>
+<li>Display the recorded waveforms directly in the terminal.</li>
+</ul>
+<p>No FPGA, external Verilog simulator, or even a separate OCaml project is needed to try this example. I tested the installation steps and the REPL session in a Docker environment, so you can follow along with the slides.</p>
+<p>And what happens if we keep playing with Hardcaml?</p>
+<p>With the help of AI coding agents, I ended up building a dual-core RISC-V SoC that boots Linux 6.18 with SMP on a Colorlight i9 FPGA board.</p>
+<p>I hope this talk encourages more people to give Hardcaml a try and enjoy building their own digital circuits.</p>
+<ul>
+<li><a href="https://github.com/janestreet/hardcaml">Hardcaml</a></li>
+<li><a href="https://github.com/takibi-lang/takibi-hardware">takibi-hardware</a></li>
+</ul>
+<p>
+<script src="https://giscus.app/client.js" data-repo="metasepi/metasepi-website" data-repo-id="MDEwOlJlcG9zaXRvcnkxMjgyMzQ5Nw==" data-category="[ENTER CATEGORY NAME HERE]" data-category-id="[ENTER CATEGORY ID HERE]" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="bottom" data-theme="preferred_color_scheme" data-lang="en" crossorigin="anonymous" async>
+</script>
+</p>
+
+    </div>
+
+    <footer>
+      <p>
+        This page is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/">Creative Commons Attribution-ShareAlike 3.0 Unported License</a>. <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-sa/3.0/80x15.png" /></a>
+        <br>
+        Metasepi project is supported by
+        <a href="http://www.metasepi-design.com/"><img alt="METASEPI DESIGN" style="border-width:0" src="../../img/metasepi_design_logo_82x25.png" /></a> ×
+        <a href="../../past-supporters.html">Past Supporters</a>
+      </p>
+    </footer>
+  </div>
+
+  <script src="//ajax.googleapis.com/ajax/libs/jquery/1.6.2/jquery.min.js"></script>
+  <script>window.jQuery || document.write('<script src="/js/libs/jquery-1.6.2.min.js"><\/script>')</script>
+
+  <!-- scripts concatenated and minified via ant build script-->
+  <script defer src="../../js/plugins.js"></script>
+  <script defer src="../../js/script.js"></script>
+  <!-- end scripts-->
+
+  <!--[if lt IE 7 ]>
+    <script src="//ajax.googleapis.com/ajax/libs/chrome-frame/1.0.3/CFInstall.min.js">
+    <script>
+      window.attachEvent('onload',function(){CFInstall.check({mode:'overlay'})})
+  <![endif]-->
+</body>

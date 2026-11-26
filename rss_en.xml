@@ -11,8 +11,16 @@
         <email>kiwamu@metasepi.org</email>
         
     </author>
-    <updated>2026-11-21T00:00:00Z</updated>
+    <updated>2026-11-28T00:00:00Z</updated>
     <entry>
+    <title>Let's Play with Hardcaml!</title>
+    <link href="https://metasepi.org//en/posts/2026-11-28-make-cpu-8.html" />
+    <id>https://metasepi.org//en/posts/2026-11-28-make-cpu-8.html</id>
+    <published>2026-11-28T00:00:00Z</published>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary type="html"><![CDATA[Building Digital Circuits in an OCaml REPL]]></summary>
+</entry>
+<entry>
     <title>RISC-V in OCaml</title>
     <link href="https://metasepi.org//en/posts/2026-11-21-rtl-meetup-19.html" />
     <id>https://metasepi.org//en/posts/2026-11-21-rtl-meetup-19.html</id>
@@ -83,14 +91,6 @@
     <published>2018-11-13T00:00:00Z</published>
     <updated>2018-11-13T00:00:00Z</updated>
     <summary type="html"><![CDATA[Shutdown Chiers iteration, and Come back to Bohai.]]></summary>
-</entry>
-<entry>
-    <title>You must buy SyncStitch with only 64,800 JPY!</title>
-    <link href="https://metasepi.org//en/posts/2018-10-15-must-buy-syncstitch.html" />
-    <id>https://metasepi.org//en/posts/2018-10-15-must-buy-syncstitch.html</id>
-    <published>2018-10-15T00:00:00Z</published>
-    <updated>2018-10-15T00:00:00Z</updated>
-    <summary type="html"><![CDATA[Dive into CSP (Communicating Sequential Processes) modeling.]]></summary>
 </entry>
 
 </feed>
