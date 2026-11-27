@@ -13,6 +13,14 @@
     </author>
     <updated>2026-11-28T00:00:00Z</updated>
     <entry>
+    <title>An HTTP request on a hobby OS</title>
+    <link href="https://metasepi.org//en/posts/2026-11-28-osdev-jp-54.html" />
+    <id>https://metasepi.org//en/posts/2026-11-28-osdev-jp-54.html</id>
+    <published>2026-11-28T00:00:00Z</published>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary type="html"><![CDATA[Running Alpine's BusyBox HTTPd on Takibi and exploring what the compiler can check along the way]]></summary>
+</entry>
+<entry>
     <title>Let's Play with Hardcaml!</title>
     <link href="https://metasepi.org//en/posts/2026-11-28-make-cpu-8.html" />
     <id>https://metasepi.org//en/posts/2026-11-28-make-cpu-8.html</id>
@@ -83,14 +91,6 @@
     <published>2019-07-19T00:00:00Z</published>
     <updated>2019-07-19T00:00:00Z</updated>
     <summary type="html"><![CDATA[Try to translate IDIOMATIC C code into human readable ATS code.]]></summary>
-</entry>
-<entry>
-    <title>So long VeriFast, and see again ATS</title>
-    <link href="https://metasepi.org//en/posts/2018-11-13-see-you-verifast.html" />
-    <id>https://metasepi.org//en/posts/2018-11-13-see-you-verifast.html</id>
-    <published>2018-11-13T00:00:00Z</published>
-    <updated>2018-11-13T00:00:00Z</updated>
-    <summary type="html"><![CDATA[Shutdown Chiers iteration, and Come back to Bohai.]]></summary>
 </entry>
 
 </feed>
